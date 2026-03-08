@@ -1,0 +1,22 @@
+{
+  "name": "douyin-mcp",
+  "version": "1.0.0",
+  "description": "Douyin MCP Server based on Playwright",
+  "main": "server-playwright.js",
+  "scripts": {
+    "start": "node server-playwright.js",
+    "login": "node login-playwright.js",
+    "dev": "node server-playwright.js"
+  },
+  "keywords": ["douyin", "mcp", "playwright"],
+  "author": "flyerhzm",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/flyerhzm/douyin-mcp.git"
+  },
+  "dependencies": {
+    "express": "^5.2.1",
+    "playwright": "^1.58.2"
+  }
+}
